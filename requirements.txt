@@ -35,10 +35,10 @@ shap>=0.44.0
 # Testing (dev)
 pytest>=7.0.0
 pytest-cov>=4.0.0
-pytest-xdist>=3.8.0
+pytest-xdist>=3.9.0
 
 # Code quality (dev)
-ruff==0.17.6
+ruff==0.17.7
 mypy>=1.0.0
 pre-commit>=3.0.0
 
